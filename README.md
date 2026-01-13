@@ -1,4 +1,4 @@
-# 🔍 Image Forensics Suite (IFS)
+#  Image Forensics Suite (IFS)
 
 **A comprehensive Python-based tool for digital forensics and CTF competitions**
 
@@ -10,9 +10,9 @@ IFS detects, analyzes, and extracts hidden data from images using multiple stega
 
 ---
 
-## 🎯 Features
+##  Features
 
-### 🔍 Core Functionalities
+###  Core Functionalities
 
 #### **1. Metadata & File Structure Analysis**
 - Extract EXIF data (camera info, GPS, timestamps)
@@ -69,7 +69,7 @@ IFS detects, analyzes, and extracts hidden data from images using multiple stega
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ImageForensicsSuite/
@@ -94,7 +94,7 @@ ImageForensicsSuite/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -129,7 +129,7 @@ python cli/ifs_cli.py --help
 
 ---
 
-## 💻 Usage
+##  Usage
 
 ### Command Line Interface (CLI)
 
@@ -176,7 +176,7 @@ python ui/gui.py
 
 ---
 
-## 📊 Analysis Techniques Explained
+##  Analysis Techniques Explained
 
 ### **Chi-Square Test**
 Statistical test that detects LSB steganography by analyzing the frequency distribution of pixel value pairs (PoVs). A low p-value (<0.05) indicates hidden data.
@@ -192,7 +192,7 @@ Extracts individual bit planes from pixel values. LSB plane should have high ent
 
 ---
 
-## 🎓 Usage Examples
+##  Usage Examples
 
 ### Example 1: Basic CTF Challenge
 ```bash
@@ -237,7 +237,7 @@ print(flags['flags'])
 
 ---
 
-## 🔧 Advanced Configuration
+##  Advanced Configuration
 
 ### Custom Steganography Patterns
 Edit `utils/flag_finder.py` to add custom flag formats:
@@ -259,7 +259,7 @@ results = ela.analyze('image.jpg')
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 ### Create Test Image with Hidden Data
 ```python
@@ -278,7 +278,7 @@ Image.fromarray(img).save('test_images/test_stego.png')
 
 ---
 
-## 🎯 CTF Tips
+##  CTF Tips
 
 ### Common Hidden Data Locations
 1. **LSB of RGB channels** - Most common
@@ -298,7 +298,7 @@ strings image.png | grep -i "flag\|ctf"
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -325,7 +325,7 @@ img.save('converted.png')
 
 ---
 
-## 📈 Performance Notes
+##  Performance Notes
 
 - **Large Images:** Analysis time scales with image size
 - **Memory Usage:** ~3-5x image file size
@@ -334,7 +334,7 @@ img.save('converted.png')
 
 ---
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - [ ] DCT/JPEG frequency domain analysis
 - [ ] Machine learning-based stego detection
@@ -346,13 +346,13 @@ img.save('converted.png')
 
 ---
 
-## 📝 License
+##  License
 
 MIT License - Feel free to use, modify, and distribute
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions welcome! Areas of interest:
 - Additional steganography algorithms
@@ -363,7 +363,7 @@ Contributions welcome! Areas of interest:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 Created for cybersecurity students and CTF enthusiasts
 
@@ -371,7 +371,7 @@ Created for cybersecurity students and CTF enthusiasts
 
 ---
 
-## 📚 References
+##  References
 
 - Fridrich, J. "RS Analysis" - LSB Detection
 - Krawetz, N. "Error Level Analysis"
@@ -380,10 +380,10 @@ Created for cybersecurity students and CTF enthusiasts
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This tool is designed for educational purposes, CTF competitions, and authorized digital forensics investigations. Users are responsible for ensuring they have proper authorization before analyzing any images.
 
 ---
 
-**Happy Hunting! 🎯🔍**
+**Happy Hunting**
